@@ -1,0 +1,325 @@
+{
+  "modern": {
+    "name": "Modern",
+    "description": "Clean, professional design with bold typography",
+    "sections": {
+      "about": {
+        "required": true,
+        "aiPrompt": "Write a compelling professional bio with 30-60 words (max 400 characters) that highlights key strengths, experience, and career goals. Be concise and impactful. Use professional language suitable for a modern portfolio.",
+        "fields": ["name", "title", "about"]
+      },
+      "skills": {
+        "required": true,
+        "aiPrompt": "List exactly 8-12 relevant technical and soft skills (max 12 items). Each skill name should be concise (under 25 characters). Focus on current technologies and industry-relevant competencies.",
+        "fields": ["skills"]
+      },
+      "experience": {
+        "required": true,
+        "aiPrompt": "Create 3-4 professional experience entries maximum. Each description should be 40-50 words (max 300 characters). Include specific achievements, technologies used, and measurable impact. Keep role and company names under 50 characters each.",
+        "fields": ["experience"]
+      },
+      "projects": {
+        "required": true,
+        "aiPrompt": "Create 4-6 professional projects. Each description should be 35-40 words (max 250 characters). Include technical details, challenges overcome, and results achieved. List up to 6 technologies per project. Keep project names under 50 characters.",
+        "fields": ["projects"]
+      },
+      "education": {
+        "required": false,
+        "aiPrompt": "List educational background including degrees, institutions, and relevant coursework or achievements.",
+        "fields": ["education"]
+      },
+      "contact": {
+        "required": true,
+        "aiPrompt": "Provide complete contact information for professional networking.",
+        "fields": ["contact"]
+      }
+    }
+  },
+  "minimal": {
+    "name": "Minimal",
+    "description": "Ultra-clean layout with generous white space",
+    "sections": {
+      "about": {
+        "required": true,
+        "aiPrompt": "Write a concise, impactful professional summary (1-2 sentences) that captures the essence of your professional identity and value proposition.",
+        "fields": ["name", "title", "about"]
+      },
+      "skills": {
+        "required": true,
+        "aiPrompt": "List 6-8 essential skills that demonstrate core competencies. Keep it focused and essential.",
+        "fields": ["skills"]
+      },
+      "experience": {
+        "required": true,
+        "aiPrompt": "Provide clean, focused experience descriptions emphasizing key roles and responsibilities without unnecessary details.",
+        "fields": ["experience"]
+      },
+      "projects": {
+        "required": true,
+        "aiPrompt": "Describe projects with minimal but impactful details, focusing on results and key technologies.",
+        "fields": ["projects"]
+      },
+      "education": {
+        "required": false,
+        "aiPrompt": "List essential educational qualifications only.",
+        "fields": ["education"]
+      },
+      "contact": {
+        "required": true,
+        "aiPrompt": "Provide essential contact information only.",
+        "fields": ["contact"]
+      }
+    }
+  },
+  "creative": {
+    "name": "Creative",
+    "description": "Bold, expressive design with dynamic elements",
+    "sections": {
+      "about": {
+        "required": true,
+        "aiPrompt": "Write an engaging, personality-driven bio that showcases creativity and passion. Use expressive language that reflects innovation and artistic approach to work.",
+        "fields": ["name", "title", "about"]
+      },
+      "skills": {
+        "required": true,
+        "aiPrompt": "List skills with creative flair, including both technical and creative abilities. Use engaging descriptions that highlight innovation and problem-solving.",
+        "fields": ["skills"]
+      },
+      "experience": {
+        "required": true,
+        "aiPrompt": "Describe professional experiences with creative storytelling, emphasizing innovative solutions, challenges overcome, and creative approaches to problems.",
+        "fields": ["experience"]
+      },
+      "projects": {
+        "required": true,
+        "aiPrompt": "Describe projects as creative endeavors, highlighting innovative features, unique solutions, and artistic elements. Focus on the creative process and impact.",
+        "fields": ["projects"]
+      },
+      "education": {
+        "required": false,
+        "aiPrompt": "Include educational background that supports creative and technical development.",
+        "fields": ["education"]
+      },
+      "contact": {
+        "required": true,
+        "aiPrompt": "Provide contact information for creative collaborations and opportunities.",
+        "fields": ["contact"]
+      }
+    }
+  },
+  "glassmorphism": {
+    "name": "Glassmorphism",
+    "description": "Frosted glass effect with depth and transparency",
+    "sections": {
+      "about": {
+        "required": true,
+        "aiPrompt": "Write a transparent, authentic professional bio that reveals your true professional identity and aspirations. Use clear, honest language that reflects transparency.",
+        "fields": ["name", "title", "about"]
+      },
+      "skills": {
+        "required": true,
+        "aiPrompt": "List skills that demonstrate clarity and precision in technical abilities. Focus on transparency in expertise and clear competencies.",
+        "fields": ["skills"]
+      },
+      "experience": {
+        "required": true,
+        "aiPrompt": "Describe experiences with clear, transparent communication about achievements, challenges, and growth. Emphasize clarity in problem-solving and results.",
+        "fields": ["experience"]
+      },
+      "projects": {
+        "required": true,
+        "aiPrompt": "Present projects with clear, detailed descriptions of processes, technologies, and outcomes. Emphasize transparency in development and results.",
+        "fields": ["projects"]
+      },
+      "education": {
+        "required": false,
+        "aiPrompt": "Provide clear educational background and qualifications.",
+        "fields": ["education"]
+      },
+      "contact": {
+        "required": true,
+        "aiPrompt": "Provide clear and accessible contact information.",
+        "fields": ["contact"]
+      }
+    }
+  },
+  "gradient": {
+    "name": "Gradient",
+    "description": "Vibrant gradients with smooth color transitions",
+    "sections": {
+      "about": {
+        "required": true,
+        "aiPrompt": "Write an energetic, dynamic bio that reflects growth and evolution in your career. Use vibrant language that suggests continuous improvement and enthusiasm.",
+        "fields": ["name", "title", "about"]
+      },
+      "skills": {
+        "required": true,
+        "aiPrompt": "List skills that show progression and versatility. Include both current proficiencies and areas of continuous learning and development.",
+        "fields": ["skills"]
+      },
+      "experience": {
+        "required": true,
+        "aiPrompt": "Describe career progression with emphasis on growth, learning, and evolution in roles and responsibilities. Highlight career transitions and skill development.",
+        "fields": ["experience"]
+      },
+      "projects": {
+        "required": true,
+        "aiPrompt": "Present projects as milestones in your professional journey, showing evolution in complexity and impact. Emphasize learning and growth through each project.",
+        "fields": ["projects"]
+      },
+      "education": {
+        "required": false,
+        "aiPrompt": "Include educational foundation and continuous learning initiatives.",
+        "fields": ["education"]
+      },
+      "contact": {
+        "required": true,
+        "aiPrompt": "Provide contact information for new opportunities and collaborations.",
+        "fields": ["contact"]
+      }
+    }
+  },
+  "neumorphism": {
+    "name": "Neumorphism",
+    "description": "Soft shadows with tactile, 3D-like appearance",
+    "sections": {
+      "about": {
+        "required": true,
+        "aiPrompt": "Write a grounded, substantial bio that conveys reliability and depth. Use language that suggests solidity, trustworthiness, and comprehensive expertise.",
+        "fields": ["name", "title", "about"]
+      },
+      "skills": {
+        "required": true,
+        "aiPrompt": "List skills that demonstrate depth and mastery. Focus on substantial technical knowledge and reliable competencies.",
+        "fields": ["skills"]
+      },
+      "experience": {
+        "required": true,
+        "aiPrompt": "Describe experiences with emphasis on depth of knowledge, substantial contributions, and reliable performance. Highlight comprehensive understanding and consistent results.",
+        "fields": ["experience"]
+      },
+      "projects": {
+        "required": true,
+        "aiPrompt": "Present projects with detailed descriptions of architecture, implementation depth, and substantial impact. Emphasize thoroughness and comprehensive solutions.",
+        "fields": ["projects"]
+      },
+      "education": {
+        "required": false,
+        "aiPrompt": "Include comprehensive educational background and qualifications.",
+        "fields": ["education"]
+      },
+      "contact": {
+        "required": true,
+        "aiPrompt": "Provide reliable contact information for professional engagements.",
+        "fields": ["contact"]
+      }
+    }
+  },
+  "antux": {
+    "name": "Antux",
+    "description": "Dark, modern portfolio with gradient accents and animations",
+    "sections": {
+      "about": {
+        "required": true,
+        "aiPrompt": "Write a modern, tech-savvy bio with 35-62 words (max 420 characters) that highlights expertise in cutting-edge technologies and innovative solutions. Use contemporary language suitable for a dark, modern aesthetic.",
+        "fields": ["name", "title", "about"]
+      },
+      "skills": {
+        "required": true,
+        "aiPrompt": "List exactly 12-15 advanced technical skills (max 15 items). Each skill name should be under 30 characters. Include modern frameworks, tools, and emerging technologies relevant to current industry standards.",
+        "fields": ["skills"]
+      },
+      "services": {
+        "required": true,
+        "aiPrompt": "Create exactly 4 professional service offerings. Each service title should be under 40 characters. Each description should be 25-28 words (max 180 characters). Focus on expertise areas and key deliverables.",
+        "fields": ["services"]
+      },
+      "experience": {
+        "required": true,
+        "aiPrompt": "Provide 4-5 experience entries maximum. Each description should be 40-45 words (max 280 characters). Role and company names under 55 characters. Include measurable impacts and modern tech stacks.",
+        "fields": ["experience"]
+      },
+      "projects": {
+        "required": true,
+        "aiPrompt": "Create 6-9 cutting-edge projects (grid layout). Each description should be 28-32 words (max 200 characters). Project names under 50 characters. List only top 4 technologies per project for card layout.",
+        "fields": ["projects"]
+      },
+      "testimonials": {
+        "required": true,
+        "aiPrompt": "Create exactly 3 authentic client testimonials. Each content should be 40-45 words (max 280 characters). Names under 40 characters. Include specific feedback about work quality, communication, and results.",
+        "fields": ["testimonials"]
+      },
+      "pricing": {
+        "required": true,
+        "aiPrompt": "Create exactly 2 competitive pricing tiers (side-by-side layout). Plan names under 40 characters. Descriptions should be 15-18 words (max 120 characters). Include exactly 6 features per tier (max 40 characters each).",
+        "fields": ["pricing"]
+      },
+      "education": {
+        "required": false,
+        "aiPrompt": "Include advanced education and certifications relevant to modern technology expertise.",
+        "fields": ["education"]
+      },
+      "contact": {
+        "required": true,
+        "aiPrompt": "Provide modern contact information optimized for tech industry networking and client acquisition.",
+        "fields": ["contact"]
+      }
+    }
+  },
+  "developer": {
+    "name": "Developer",
+    "description": "Professional developer portfolio with skills showcase, project filtering, and interactive elements",
+    "sections": {
+      "about": {
+        "required": true,
+        "aiPrompt": "Write a compelling professional bio with 30-60 words (max 400 characters) highlighting development expertise, experience, and technical strengths. Focus on coding skills and problem-solving abilities.",
+        "fields": ["name", "title", "about"]
+      },
+      "skills": {
+        "required": true,
+        "aiPrompt": "List exactly 6 technical skills with percentages. Include programming languages, frameworks, and tools. Each skill should have a proficiency percentage between 85-95%.",
+        "fields": ["skills"]
+      },
+      "experience": {
+        "required": true,
+        "aiPrompt": "Create 4 professional experience entries focusing on development roles. Each description should highlight technical achievements and technologies used.",
+        "fields": ["experience"]
+      },
+      "education": {
+        "required": true,
+        "aiPrompt": "Include relevant educational background in computer science, software engineering, or related technical fields.",
+        "fields": ["education"]
+      },
+      "services": {
+        "required": true,
+        "aiPrompt": "Create exactly 4 development service offerings (Web Design, Graphic Design, Web Development, UI/UX Design). Each should have a price and description.",
+        "fields": ["services"]
+      },
+      "projects": {
+        "required": true,
+        "aiPrompt": "Create 6 projects with filtering categories (UI/UX Design, Graphic Design). Include project descriptions, technologies used, and optional links.",
+        "fields": ["projects"]
+      },
+      "team": {
+        "required": true,
+        "aiPrompt": "Create exactly 3 team member profiles with names, roles, and images for a development team.",
+        "fields": ["team"]
+      },
+      "testimonials": {
+        "required": true,
+        "aiPrompt": "Create exactly 3 client testimonials with names, roles, companies, content, and images. Focus on development project feedback.",
+        "fields": ["testimonials"]
+      },
+      "contact": {
+        "required": true,
+        "aiPrompt": "Provide complete contact information including address, phone, email, website, and social media links (Twitter, Facebook, YouTube, LinkedIn).",
+        "fields": ["contact"]
+      },
+      "stats": {
+        "required": true,
+        "aiPrompt": "Provide numerical statistics: years of experience (15), happy clients (1234), projects completed (1234).",
+        "fields": ["stats"]
+      }
+    }
+  }
+}
